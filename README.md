@@ -82,11 +82,12 @@ Refer to `reports/traffic-analysis-report.md` for detailed findings.
 
 \## Evidence
 
-Screenshots are retained in the Windows host Gallery. The packet capture is currently stored in the Kali Linux project directory.
+Screenshots are included in the screenshots/ folder. The packet capture is included in captures/network-traffic.pcapng.
 
 
 
 \## Conclusion
 
 Successfully captured and analyzed network traffic using Wireshark and TShark.
+
 
